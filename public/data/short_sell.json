@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-11-28T05:41:06.381Z",
+  "updatedAt": "2026-11-30T23:32:23.681Z",
   "data": [
+    {
+      "date": "2026/11/30",
+      "label": "11月第6週",
+      "ratio": 40.7
+    },
     {
       "date": "2026/11/27",
       "label": "11月第5週",
@@ -255,14 +260,15 @@
       "date": "2025/12/12",
       "label": "12月第2週",
       "ratio": 38.6
-    },
-    {
-      "date": "2025/12/05",
-      "label": "12月第1週",
-      "ratio": 40.9
     }
   ],
   "daily": [
+    {
+      "date": "2026/11/30",
+      "ratio": 40.7,
+      "unrestricted": 34.7,
+      "restricted": 6
+    },
     {
       "date": "2026/11/27",
       "ratio": 42.8,
@@ -3256,12 +3262,6 @@
       "ratio": 38.7,
       "unrestricted": 31.1,
       "restricted": 7.6
-    },
-    {
-      "date": "2024/11/07",
-      "ratio": 39.7,
-      "unrestricted": 32,
-      "restricted": 7.7
     }
   ]
 }
