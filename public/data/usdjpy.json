@@ -1,13 +1,21 @@
 {
-  "updatedAt": "2026-12-02T11:11:43.234Z",
+  "updatedAt": "2026-12-03T12:47:10.798Z",
   "data": [
     {
+      "time": "2026-12-03",
+      "close": 160.27,
+      "change": -0.44,
+      "changePct": -0.27,
+      "ma5": 159.89,
+      "ma5dev": 0.24
+    },
+    {
       "time": "2026-12-02",
-      "close": 161.43,
-      "change": 1.82,
-      "changePct": 1.14,
-      "ma5": 159.82,
-      "ma5dev": 1.01
+      "close": 160.71,
+      "change": 1.1,
+      "changePct": 0.69,
+      "ma5": 159.67,
+      "ma5dev": 0.65
     },
     {
       "time": "2026-12-01",
@@ -710,14 +718,6 @@
       "close": 160.18,
       "change": 0,
       "changePct": 0,
-      "ma5": null,
-      "ma5dev": null
-    },
-    {
-      "time": "2026-07-30",
-      "close": 160.18,
-      "change": null,
-      "changePct": null,
       "ma5": null,
       "ma5dev": null
     }

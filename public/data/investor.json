@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T11:11:39.982Z",
+  "updatedAt": "2026-12-03T12:47:07.503Z",
   "data": [
+    {
+      "date": "2026/11/27",
+      "label": "11月第5週",
+      "foreigner": -3948.078,
+      "individual": -5396.534,
+      "trustBank": 5492.714,
+      "securities": 1678.56
+    },
     {
       "date": "2026/11/20",
       "label": "11月第4週",
@@ -408,14 +416,6 @@
       "individual": 2076.907,
       "trustBank": -2084.938,
       "securities": -3449.738
-    },
-    {
-      "date": "2025/11/28",
-      "label": "11月第5週",
-      "foreigner": -1162.673,
-      "individual": -4528.329,
-      "trustBank": 236.349,
-      "securities": 3702.708
     }
   ]
 }
