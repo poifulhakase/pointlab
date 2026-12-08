@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-05T05:26:24.691Z",
+  "updatedAt": "2026-12-07T23:58:20.379Z",
   "data": [
+    {
+      "date": "2026/12/07",
+      "label": "12月第2週",
+      "ratio25": 98.83,
+      "advances": null,
+      "declines": null
+    },
     {
       "date": "2026/12/04",
       "label": "12月第1週",
@@ -355,13 +362,6 @@
       "date": "2025/12/19",
       "label": "12月第3週",
       "ratio25": 110.9,
-      "advances": null,
-      "declines": null
-    },
-    {
-      "date": "2025/12/12",
-      "label": "12月第2週",
-      "ratio25": 119.22,
       "advances": null,
       "declines": null
     }

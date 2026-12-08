@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-05T05:26:24.469Z",
+  "updatedAt": "2026-12-07T23:58:20.300Z",
   "data": [
+    {
+      "time": "2026-12-07",
+      "close": 160.35,
+      "change": -0.58,
+      "changePct": -0.36,
+      "ma5": 160.44,
+      "ma5dev": -0.06
+    },
     {
       "time": "2026-12-04",
       "close": 160.93,
@@ -710,14 +718,6 @@
       "close": 157.69,
       "change": 0.16,
       "changePct": 0.1,
-      "ma5": null,
-      "ma5dev": null
-    },
-    {
-      "time": "2026-08-03",
-      "close": 157.53,
-      "change": null,
-      "changePct": null,
       "ma5": null,
       "ma5dev": null
     }
