@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08T22:01:20.793Z",
+  "updatedAt": "2026-12-08T23:44:53.796Z",
   "data": [
     {
       "time": "2026-12-08",
-      "close": 160.72,
-      "change": -0.02,
-      "changePct": -0.01,
+      "close": 160.74,
+      "change": 0,
+      "changePct": 0,
       "ma5": 160.74,
-      "ma5dev": -0.01
+      "ma5dev": 0
     },
     {
       "time": "2026-12-07",

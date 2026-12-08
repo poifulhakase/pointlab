@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:01:41.639Z",
+  "updatedAt": "2026-12-08T23:45:14.650Z",
   "proxy": "etf",
   "periods": {
     "chg1m": {
@@ -35,11 +35,11 @@
   "infl": {
     "symbol": "T10YIE",
     "label": "期待インフレ率（10年BEI）",
-    "time": "2026-12-07",
-    "last": 2.12,
-    "chg3m": -0.23,
-    "from": "2026-09-04",
-    "to": "2026-12-07"
+    "time": "2026-12-08",
+    "last": 2.13,
+    "chg3m": -0.24,
+    "from": "2026-09-08",
+    "to": "2026-12-08"
   },
   "macro": {
     "lastAnchor": "reverseFinancial"
