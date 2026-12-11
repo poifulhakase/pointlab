@@ -1,17 +1,29 @@
 {
-  "updatedAt": "2026-12-10T03:30:32.746Z",
+  "updatedAt": "2026-12-11T03:43:52.286Z",
   "data": [
+    {
+      "date": "2026-12-11",
+      "open": 58816,
+      "high": 58870,
+      "low": 57747,
+      "close": 57888,
+      "volume": 0,
+      "prev_close": 59814,
+      "change": -1926,
+      "change_pct": -3.22,
+      "ma25_dev": -2.51
+    },
     {
       "date": "2026-12-10",
       "open": 59722,
       "high": 60447,
       "low": 59215,
-      "close": 59637,
-      "volume": 0,
+      "close": 59814,
+      "volume": 172100000,
       "prev_close": 59355,
-      "change": 282,
-      "change_pct": 0.48,
-      "ma25_dev": 0.23
+      "change": 459,
+      "change_pct": 0.77,
+      "ma25_dev": 0.52
     },
     {
       "date": "2026-12-09",
@@ -168,18 +180,6 @@
       "change": -3007,
       "change_pct": -5.06,
       "ma25_dev": -8.47
-    },
-    {
-      "date": "2026-11-19",
-      "open": 59025,
-      "high": 59661,
-      "low": 58751,
-      "close": 59444,
-      "volume": 138300000,
-      "prev_close": 59024,
-      "change": 420,
-      "change_pct": 0.71,
-      "ma25_dev": -4.09
     }
   ]
 }
