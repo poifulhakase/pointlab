@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T06:05:01.155Z",
+  "updatedAt": "2026-12-12T03:37:09.371Z",
   "data": [
     {
       "date": "2026-12-11",
       "open": 58816,
       "high": 58870,
-      "low": 57747,
-      "close": 57755,
-      "volume": 0,
+      "low": 57560,
+      "close": 57565,
+      "volume": 191100000,
       "prev_close": 59814,
-      "change": -2059,
-      "change_pct": -3.44,
-      "ma25_dev": -2.73
+      "change": -2249,
+      "change_pct": -3.76,
+      "ma25_dev": -3.03
     },
     {
       "date": "2026-12-10",
