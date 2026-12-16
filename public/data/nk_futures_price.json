@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-15T10:16:40.618Z",
+  "updatedAt": "2026-12-16T04:50:34.251Z",
   "data": [
+    {
+      "date": "2026-12-16",
+      "open": 57487,
+      "high": 58289,
+      "low": 56804,
+      "close": 58102,
+      "volume": 0,
+      "prev_close": 58198,
+      "change": -96,
+      "change_pct": -0.16,
+      "ma25_dev": -2.02
+    },
     {
       "date": "2026-12-15",
       "open": 58363,
@@ -168,18 +180,6 @@
       "change": 487,
       "change_pct": 0.85,
       "ma25_dev": -5.45
-    },
-    {
-      "date": "2026-11-25",
-      "open": 58383,
-      "high": 58473,
-      "low": 56503,
-      "close": 57012,
-      "volume": 199100000,
-      "prev_close": 58645,
-      "change": -1633,
-      "change_pct": -2.78,
-      "ma25_dev": -6.66
     }
   ]
 }
