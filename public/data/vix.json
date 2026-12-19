@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T17:50:44.672Z",
+  "updatedAt": "2026-12-19T03:18:22.518Z",
   "data": [
     {
       "date": "2026/12/18",
-      "close": 17.89,
-      "change": -2.49,
-      "changePct": -12.22
+      "close": 17.39,
+      "change": 0,
+      "changePct": 0
     },
     {
       "date": "2026/12/14",
-      "close": 20.38,
-      "change": -2.87,
-      "changePct": -12.34
+      "close": 17.39,
+      "change": -5.86,
+      "changePct": -25.2
     },
     {
       "date": "2026/12/07",
