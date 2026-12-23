@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-19T03:18:22.451Z",
+  "updatedAt": "2026-12-22T19:34:52.710Z",
   "data": [
+    {
+      "date": "2026/12/18",
+      "label": "12月第3週",
+      "longBal": 5344445,
+      "shortBal": 793625,
+      "ratio": 6.73,
+      "evalRatio": -13.92
+    },
     {
       "date": "2026/12/11",
       "label": "12月第2週",
@@ -408,14 +416,6 @@
       "shortBal": 914726,
       "ratio": 5.21,
       "evalRatio": -7.56
-    },
-    {
-      "date": "2025/12/05",
-      "label": "12月第1週",
-      "longBal": 4782877,
-      "shortBal": 900561,
-      "ratio": 5.31,
-      "evalRatio": -8.13
     }
   ]
 }

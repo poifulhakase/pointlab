@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-19T03:18:22.746Z",
+  "updatedAt": "2026-12-22T19:34:53.126Z",
   "data": [
+    {
+      "time": "2026-12-22",
+      "close": 161.7,
+      "change": 0.01,
+      "changePct": 0.01,
+      "ma5": 161.76,
+      "ma5dev": -0.04
+    },
+    {
+      "time": "2026-12-21",
+      "close": 161.69,
+      "change": 0.19,
+      "changePct": 0.12,
+      "ma5": 161.78,
+      "ma5dev": -0.06
+    },
     {
       "time": "2026-12-18",
       "close": 161.5,
@@ -678,16 +694,16 @@
       "close": 159.14,
       "change": 0.26,
       "changePct": 0.16,
-      "ma5": 158.95,
-      "ma5dev": 0.12
+      "ma5": null,
+      "ma5dev": null
     },
     {
       "time": "2026-08-21",
       "close": 158.88,
       "change": 0,
       "changePct": 0,
-      "ma5": 158.99,
-      "ma5dev": -0.07
+      "ma5": null,
+      "ma5dev": null
     },
     {
       "time": "2026-08-20",
@@ -700,22 +716,6 @@
     {
       "time": "2026-08-19",
       "close": 158.28,
-      "change": -1.27,
-      "changePct": -0.8,
-      "ma5": null,
-      "ma5dev": null
-    },
-    {
-      "time": "2026-08-18",
-      "close": 159.55,
-      "change": 0.21,
-      "changePct": 0.13,
-      "ma5": null,
-      "ma5dev": null
-    },
-    {
-      "time": "2026-08-17",
-      "close": 159.34,
       "change": null,
       "changePct": null,
       "ma5": null,
