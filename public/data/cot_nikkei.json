@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-23T19:16:07.217Z",
+  "updatedAt": "2026-12-24T17:25:03.918Z",
   "data": [
+    {
+      "date": "2026-12-21",
+      "label": "12月第4週",
+      "openInterest": 20591,
+      "nonCommLong": 4778,
+      "nonCommShort": 4508,
+      "nonCommNet": 270,
+      "commLong": 9860,
+      "commShort": 7126,
+      "commNet": 2734,
+      "nonReptLong": 15561,
+      "nonReptShort": 12557,
+      "nonReptNet": 3004
+    },
     {
       "date": "2026-12-16",
       "label": "12月第3週",
@@ -714,20 +728,6 @@
       "nonReptLong": 24125,
       "nonReptShort": 15162,
       "nonReptNet": 8963
-    },
-    {
-      "date": "2025-12-30",
-      "label": "12月第5週",
-      "openInterest": 30035,
-      "nonCommLong": 5368,
-      "nonCommShort": 6243,
-      "nonCommNet": -875,
-      "commLong": 17861,
-      "commShort": 7226,
-      "commNet": 10635,
-      "nonReptLong": 23920,
-      "nonReptShort": 14376,
-      "nonReptNet": 9544
     }
   ]
 }
