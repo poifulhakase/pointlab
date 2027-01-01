@@ -1,626 +1,626 @@
 {
-  "updatedAt": "2026-12-31T20:07:19.153Z",
+  "updatedAt": "2027-01-01T18:25:48.641Z",
   "data": [
     {
       "date": "2026/12/31",
-      "close": 18.37,
-      "change": 1.55,
-      "changePct": 9.22
+      "close": 17.69,
+      "change": 0,
+      "changePct": 0
     },
     {
-      "date": "2026/12/28",
-      "close": 16.82,
-      "change": 2,
-      "changePct": 13.5
+      "date": "2026/12/26",
+      "close": 17.69,
+      "change": 2.87,
+      "changePct": 19.37
     },
     {
-      "date": "2026/12/21",
+      "date": "2026/12/19",
       "close": 14.82,
       "change": -2.57,
       "changePct": -14.78
     },
     {
-      "date": "2026/12/14",
+      "date": "2026/12/12",
       "close": 17.39,
       "change": -5.86,
       "changePct": -25.2
     },
     {
-      "date": "2026/12/07",
+      "date": "2026/12/05",
       "close": 23.25,
       "change": 1.58,
       "changePct": 7.29
     },
     {
-      "date": "2026/11/30",
+      "date": "2026/11/28",
       "close": 21.67,
       "change": -2.14,
       "changePct": -8.99
     },
     {
-      "date": "2026/11/23",
+      "date": "2026/11/21",
       "close": 23.81,
       "change": -12.08,
       "changePct": -33.66
     },
     {
-      "date": "2026/11/16",
+      "date": "2026/11/14",
       "close": 35.89,
       "change": 16.59,
       "changePct": 85.96
     },
     {
-      "date": "2026/11/09",
+      "date": "2026/11/07",
       "close": 19.3,
       "change": -6.34,
       "changePct": -24.73
     },
     {
-      "date": "2026/11/02",
+      "date": "2026/10/31",
       "close": 25.64,
       "change": 6.22,
       "changePct": 32.03
     },
     {
-      "date": "2026/10/26",
+      "date": "2026/10/24",
       "close": 19.42,
       "change": -0.03,
       "changePct": -0.15
     },
     {
-      "date": "2026/10/19",
+      "date": "2026/10/17",
       "close": 19.45,
       "change": -0.54,
       "changePct": -2.7
     },
     {
-      "date": "2026/10/12",
+      "date": "2026/10/10",
       "close": 19.99,
       "change": 5.15,
       "changePct": 34.7
     },
     {
-      "date": "2026/10/05",
+      "date": "2026/10/03",
       "close": 14.84,
       "change": -0.47,
       "changePct": -3.07
     },
     {
-      "date": "2026/09/28",
+      "date": "2026/09/26",
       "close": 15.31,
       "change": 0.44,
       "changePct": 2.96
     },
     {
-      "date": "2026/09/21",
+      "date": "2026/09/19",
       "close": 14.87,
       "change": 0.06,
       "changePct": 0.41
     },
     {
-      "date": "2026/09/14",
+      "date": "2026/09/12",
       "close": 14.81,
       "change": -1.03,
       "changePct": -6.5
     },
     {
-      "date": "2026/09/07",
+      "date": "2026/09/05",
       "close": 15.84,
       "change": 1.31,
       "changePct": 9.02
     },
     {
-      "date": "2026/08/31",
+      "date": "2026/08/29",
       "close": 14.53,
       "change": 0.1,
       "changePct": 0.69
     },
     {
-      "date": "2026/08/24",
+      "date": "2026/08/22",
       "close": 14.43,
       "change": -0.7,
       "changePct": -4.63
     },
     {
-      "date": "2026/08/17",
+      "date": "2026/08/15",
       "close": 15.13,
       "change": 0.88,
       "changePct": 6.18
     },
     {
-      "date": "2026/08/10",
+      "date": "2026/08/08",
       "close": 14.25,
       "change": -0.65,
       "changePct": -4.36
     },
     {
-      "date": "2026/08/03",
+      "date": "2026/08/01",
       "close": 14.9,
       "change": -1.09,
       "changePct": -6.82
     },
     {
-      "date": "2026/07/27",
+      "date": "2026/07/25",
       "close": 15.99,
       "change": -2.59,
       "changePct": -13.94
     },
     {
-      "date": "2026/07/20",
+      "date": "2026/07/18",
       "close": 18.58,
       "change": -0.19,
       "changePct": -1.01
     },
     {
-      "date": "2026/07/13",
+      "date": "2026/07/11",
       "close": 18.77,
       "change": 3.74,
       "changePct": 24.88
     },
     {
-      "date": "2026/07/06",
+      "date": "2026/07/04",
       "close": 15.03,
       "change": -1.12,
       "changePct": -6.93
     },
     {
-      "date": "2026/06/29",
+      "date": "2026/06/27",
       "close": 16.15,
       "change": -2.26,
       "changePct": -12.28
     },
     {
-      "date": "2026/06/22",
+      "date": "2026/06/20",
       "close": 18.41,
       "change": 2.01,
       "changePct": 12.26
     },
     {
-      "date": "2026/06/15",
+      "date": "2026/06/13",
       "close": 16.4,
       "change": -1.28,
       "changePct": -7.24
     },
     {
-      "date": "2026/06/08",
+      "date": "2026/06/06",
       "close": 17.68,
       "change": -3.83,
       "changePct": -17.81
     },
     {
-      "date": "2026/06/01",
+      "date": "2026/05/30",
       "close": 21.51,
       "change": 6.19,
       "changePct": 40.4
     },
     {
-      "date": "2026/05/25",
+      "date": "2026/05/23",
       "close": 15.32,
       "change": -1.38,
       "changePct": -8.26
     },
     {
-      "date": "2026/05/18",
+      "date": "2026/05/16",
       "close": 16.7,
       "change": -1.73,
       "changePct": -9.39
     },
     {
-      "date": "2026/05/11",
+      "date": "2026/05/09",
       "close": 18.43,
       "change": 1.24,
       "changePct": 7.21
     },
     {
-      "date": "2026/05/04",
+      "date": "2026/05/02",
       "close": 17.19,
       "change": 0.2,
       "changePct": 1.18
     },
     {
-      "date": "2026/04/27",
+      "date": "2026/04/25",
       "close": 16.99,
       "change": -1.72,
       "changePct": -9.19
     },
     {
-      "date": "2026/04/20",
+      "date": "2026/04/18",
       "close": 18.71,
       "change": 1.23,
       "changePct": 7.04
     },
     {
-      "date": "2026/04/13",
+      "date": "2026/04/11",
       "close": 17.48,
       "change": -1.75,
       "changePct": -9.1
     },
     {
-      "date": "2026/04/06",
+      "date": "2026/04/04",
       "close": 19.23,
       "change": -4.64,
       "changePct": -19.44
     },
     {
-      "date": "2026/03/30",
+      "date": "2026/03/28",
       "close": 23.87,
       "change": -7.18,
       "changePct": -23.12
     },
     {
-      "date": "2026/03/23",
+      "date": "2026/03/21",
       "close": 31.05,
       "change": 4.27,
       "changePct": 15.94
     },
     {
-      "date": "2026/03/16",
+      "date": "2026/03/14",
       "close": 26.78,
       "change": -0.41,
       "changePct": -1.51
     },
     {
-      "date": "2026/03/09",
+      "date": "2026/03/07",
       "close": 27.19,
       "change": -2.3,
       "changePct": -7.8
     },
     {
-      "date": "2026/03/02",
+      "date": "2026/02/28",
       "close": 29.49,
       "change": 9.63,
       "changePct": 48.49
     },
     {
-      "date": "2026/02/23",
+      "date": "2026/02/21",
       "close": 19.86,
       "change": 0.77,
       "changePct": 4.03
     },
     {
-      "date": "2026/02/16",
+      "date": "2026/02/14",
       "close": 19.09,
       "change": -1.51,
       "changePct": -7.33
     },
     {
-      "date": "2026/02/09",
+      "date": "2026/02/07",
       "close": 20.6,
       "change": 0.23,
       "changePct": 1.13
     },
     {
-      "date": "2026/02/02",
+      "date": "2026/01/31",
       "close": 20.37,
       "change": 2.93,
       "changePct": 16.8
     },
     {
-      "date": "2026/01/26",
+      "date": "2026/01/24",
       "close": 17.44,
       "change": 1.35,
       "changePct": 8.39
     },
     {
-      "date": "2026/01/19",
+      "date": "2026/01/17",
       "close": 16.09,
       "change": 0.23,
       "changePct": 1.45
     },
     {
-      "date": "2026/01/12",
+      "date": "2026/01/10",
       "close": 15.86,
       "change": 1.37,
       "changePct": 9.45
     },
     {
-      "date": "2026/01/05",
+      "date": "2026/01/03",
       "close": 14.49,
       "change": -0.02,
       "changePct": -0.14
     },
     {
-      "date": "2025/12/29",
+      "date": "2025/12/27",
       "close": 14.51,
       "change": 0.91,
       "changePct": 6.69
     },
     {
-      "date": "2025/12/22",
+      "date": "2025/12/20",
       "close": 13.6,
       "change": -1.31,
       "changePct": -8.79
     },
     {
-      "date": "2025/12/15",
+      "date": "2025/12/13",
       "close": 14.91,
       "change": -0.83,
       "changePct": -5.27
     },
     {
-      "date": "2025/12/08",
+      "date": "2025/12/06",
       "close": 15.74,
       "change": 0.33,
       "changePct": 2.14
     },
     {
-      "date": "2025/12/01",
+      "date": "2025/11/29",
       "close": 15.41,
       "change": -0.94,
       "changePct": -5.75
     },
     {
-      "date": "2025/11/24",
+      "date": "2025/11/22",
       "close": 16.35,
       "change": -7.08,
       "changePct": -30.22
     },
     {
-      "date": "2025/11/17",
+      "date": "2025/11/15",
       "close": 23.43,
       "change": 3.6,
       "changePct": 18.15
     },
     {
-      "date": "2025/11/10",
+      "date": "2025/11/08",
       "close": 19.83,
       "change": 0.75,
       "changePct": 3.93
     },
     {
-      "date": "2025/11/03",
+      "date": "2025/11/01",
       "close": 19.08,
       "change": 1.64,
       "changePct": 9.4
     },
     {
-      "date": "2025/10/27",
+      "date": "2025/10/25",
       "close": 17.44,
       "change": 1.07,
       "changePct": 6.54
     },
     {
-      "date": "2025/10/20",
+      "date": "2025/10/18",
       "close": 16.37,
       "change": -4.41,
       "changePct": -21.22
     },
     {
-      "date": "2025/10/13",
+      "date": "2025/10/11",
       "close": 20.78,
       "change": -0.88,
       "changePct": -4.06
     },
     {
-      "date": "2025/10/06",
+      "date": "2025/10/04",
       "close": 21.66,
       "change": 5.01,
       "changePct": 30.09
     },
     {
-      "date": "2025/09/29",
+      "date": "2025/09/27",
       "close": 16.65,
       "change": 1.36,
       "changePct": 8.89
     },
     {
-      "date": "2025/09/22",
+      "date": "2025/09/20",
       "close": 15.29,
       "change": -0.16,
       "changePct": -1.04
     },
     {
-      "date": "2025/09/15",
+      "date": "2025/09/13",
       "close": 15.45,
       "change": 0.69,
       "changePct": 4.67
     },
     {
-      "date": "2025/09/08",
+      "date": "2025/09/06",
       "close": 14.76,
       "change": -0.42,
       "changePct": -2.77
     },
     {
-      "date": "2025/09/01",
+      "date": "2025/08/30",
       "close": 15.18,
       "change": -0.18,
       "changePct": -1.17
     },
     {
-      "date": "2025/08/25",
+      "date": "2025/08/23",
       "close": 15.36,
       "change": 1.14,
       "changePct": 8.02
     },
     {
-      "date": "2025/08/18",
+      "date": "2025/08/16",
       "close": 14.22,
       "change": -0.87,
       "changePct": -5.77
     },
     {
-      "date": "2025/08/11",
+      "date": "2025/08/09",
       "close": 15.09,
       "change": -0.06,
       "changePct": -0.4
     },
     {
-      "date": "2025/08/04",
+      "date": "2025/08/02",
       "close": 15.15,
       "change": -5.23,
       "changePct": -25.66
     },
     {
-      "date": "2025/07/28",
+      "date": "2025/07/26",
       "close": 20.38,
       "change": 5.45,
       "changePct": 36.5
     },
     {
-      "date": "2025/07/21",
+      "date": "2025/07/19",
       "close": 14.93,
       "change": -1.48,
       "changePct": -9.02
     },
     {
-      "date": "2025/07/14",
+      "date": "2025/07/12",
       "close": 16.41,
       "change": 0.01,
       "changePct": 0.06
     },
     {
-      "date": "2025/07/07",
+      "date": "2025/07/05",
       "close": 16.4,
       "change": 0.02,
       "changePct": 0.12
     },
     {
-      "date": "2025/06/30",
+      "date": "2025/06/28",
       "close": 16.38,
       "change": 0.06,
       "changePct": 0.37
     },
     {
-      "date": "2025/06/23",
+      "date": "2025/06/21",
       "close": 16.32,
       "change": -4.3,
       "changePct": -20.85
     },
     {
-      "date": "2025/06/16",
+      "date": "2025/06/14",
       "close": 20.62,
       "change": -0.2,
       "changePct": -0.96
     },
     {
-      "date": "2025/06/09",
+      "date": "2025/06/07",
       "close": 20.82,
       "change": 4.05,
       "changePct": 24.15
     },
     {
-      "date": "2025/06/02",
+      "date": "2025/05/31",
       "close": 16.77,
       "change": -1.8,
       "changePct": -9.69
     },
     {
-      "date": "2025/05/26",
+      "date": "2025/05/24",
       "close": 18.57,
       "change": -3.72,
       "changePct": -16.69
     },
     {
-      "date": "2025/05/19",
+      "date": "2025/05/17",
       "close": 22.29,
       "change": 5.05,
       "changePct": 29.29
     },
     {
-      "date": "2025/05/12",
+      "date": "2025/05/10",
       "close": 17.24,
       "change": -4.66,
       "changePct": -21.28
     },
     {
-      "date": "2025/05/05",
+      "date": "2025/05/03",
       "close": 21.9,
       "change": -0.78,
       "changePct": -3.44
     },
     {
-      "date": "2025/04/28",
+      "date": "2025/04/26",
       "close": 22.68,
       "change": -2.16,
       "changePct": -8.7
     },
     {
-      "date": "2025/04/21",
+      "date": "2025/04/19",
       "close": 24.84,
       "change": -4.81,
       "changePct": -16.22
     },
     {
-      "date": "2025/04/14",
+      "date": "2025/04/12",
       "close": 29.65,
       "change": -7.91,
       "changePct": -21.06
     },
     {
-      "date": "2025/04/07",
+      "date": "2025/04/05",
       "close": 37.56,
       "change": -7.75,
       "changePct": -17.1
     },
     {
-      "date": "2025/03/31",
+      "date": "2025/03/29",
       "close": 45.31,
       "change": 23.66,
       "changePct": 109.28
     },
     {
-      "date": "2025/03/24",
+      "date": "2025/03/22",
       "close": 21.65,
       "change": 2.37,
       "changePct": 12.29
     },
     {
-      "date": "2025/03/17",
+      "date": "2025/03/15",
       "close": 19.28,
       "change": -2.49,
       "changePct": -11.44
     },
     {
-      "date": "2025/03/10",
+      "date": "2025/03/08",
       "close": 21.77,
       "change": -1.6,
       "changePct": -6.85
     },
     {
-      "date": "2025/03/03",
+      "date": "2025/03/01",
       "close": 23.37,
       "change": 3.74,
       "changePct": 19.05
     },
     {
-      "date": "2025/02/24",
+      "date": "2025/02/22",
       "close": 19.63,
       "change": 1.42,
       "changePct": 7.8
     },
     {
-      "date": "2025/02/17",
+      "date": "2025/02/15",
       "close": 18.21,
       "change": 3.44,
       "changePct": 23.29
     },
     {
-      "date": "2025/02/10",
+      "date": "2025/02/08",
       "close": 14.77,
       "change": -1.77,
       "changePct": -10.7
     },
     {
-      "date": "2025/02/03",
+      "date": "2025/02/01",
       "close": 16.54,
       "change": 0.11,
       "changePct": 0.67
     },
     {
-      "date": "2025/01/27",
+      "date": "2025/01/25",
       "close": 16.43,
       "change": 1.58,
       "changePct": 10.64
     },
     {
-      "date": "2025/01/20",
+      "date": "2025/01/18",
       "close": 14.85,
       "change": -1.12,
       "changePct": -7.01
     },
     {
-      "date": "2025/01/13",
+      "date": "2025/01/11",
       "close": 15.97,
       "change": null,
       "changePct": null
